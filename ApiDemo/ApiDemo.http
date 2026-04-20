@@ -20,3 +20,11 @@ Accept: application/json
 ###
 GET {{ApiDemo_HostAddress}}/movie/12
 Accept: application/json
+
+###
+GET {{ApiDemo_HostAddress}}/movie/1
+Accept: application/json
+
+###
+DELETE {{ApiDemo_HostAddress}}/movie/1
+Accept: application/json
